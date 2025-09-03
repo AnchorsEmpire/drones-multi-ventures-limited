@@ -1,0 +1,236 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+ line-height: 1.6;
+  background: ;
+  color: #333;
+}
+
+header {
+   position:relative;
+  background: black;
+  color: white;
+  padding: 10px 20px;
+  border-bottom: 2px solid green;
+}
+.topper{
+    position:fixed;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; 
+  background-color:transparent;
+  color:black;
+}
+.enroll {
+   text-align:right;
+    width:100vw;
+    text-decoration:none;
+    background-color:green;
+    margin:0px;
+    padding:0px;
+}
+.enroll a{
+    color:white;
+    background-color:green;
+    margin-right:20px;
+}
+.enroll a:hover{
+    color:yellow;
+    margin-right:20px;
+}
+
+
+.logo {
+  margin: 0;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  
+}
+
+.nav-links a {
+  color:white;
+  text-decoration: none;
+  font-weight: bold;
+  padding:5px 10px;
+}
+
+.nav-links a.active{
+  color: yellow;
+  background-color:transparent;
+  box-shadow:5px 5px 20px green;
+  border-radius:10px;
+  border:green;
+}
+.nav-links a:hover{
+  color: yellow;
+  border-bottom:2px solid green;
+ 
+
+}
+
+.hero {
+  margin:0px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  height:50vw;
+  padding: 100px 20px;
+  background: url('./image/bg8.jpeg') no-repeat center center/cover;
+  color: yellow;
+  font-size:3em;
+  font-family:"Boundless Pro bold" san-serif;
+  -webki-text-stroke:2px black;
+  font-weight:600;
+}
+.hero h1{
+    border-bottom:3px solid red;
+    padding:0px;
+}
+.hero p{
+    font-size:20px;
+    margin:0px;
+    padding:0px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #ff6600;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+.btn:hover{
+    background-color:green;
+
+}
+
+.content {
+  padding: 40px 20px;
+}
+
+.services-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  flex: 1 1 250px;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.card button {
+  background: #004080;
+  color: white;
+  border: none;
+  padding: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.card button:hover {
+  background: #003060;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: black;
+  color: white;
+  margin-top: 20px;
+}
+
+
+
+/* ------------------- Responsive Styles ------------------- */
+
+/* Tablets and smaller (≤ 768px) */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .logo{
+      display:none;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 10px;
+    gap: 10px;
+  }
+
+  .hero {
+    padding: 60px 20px;
+  }
+
+  .services-container {
+    flex-direction: column;
+  }
+
+  .card {
+    width: 100%;
+  }
+}
+
+/* Mobile (≤ 480px) */
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+
+  header {
+    padding: 15px;
+  }
+
+  .logo {
+      display:none;
+    font-size: 18px;
+  }
+
+  .hero h1 {
+    font-size: 24px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .btn {
+    padding: 8px 15px;
+    font-size: 14px;
+  }
+
+  .services-container {
+    gap: 15px;
+  }
+
+  .card {
+    padding: 15px;
+  }
+
+  footer {
+    font-size: 14px;
+    position:absolute;
+    bottom:0px;
+  }
+}
